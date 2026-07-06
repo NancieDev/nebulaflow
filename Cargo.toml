@@ -1,0 +1,18 @@
+[workspace]
+members = ["contracts/nebula_flow"]
+resolver = "2"
+
+[workspace.package]
+version = "2.0.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/NancieDev/nebulaflow"
+authors = ["NancieDev"]
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+all = "warn"
+pedantic = "warn"
+nursery = "warn"

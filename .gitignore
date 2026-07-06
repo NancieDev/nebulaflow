@@ -1,0 +1,26 @@
+# Rust build artifacts
+/target/
+Cargo.lock
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# OS-specific
+Thumbs.db
+.env
+.env.local
+
+# Test coverage
+tarpaulin-report.html
+cobertura.xml
+
+# Contract artifacts
+*.wasm
+*.optimized.wasm
+*.contract
